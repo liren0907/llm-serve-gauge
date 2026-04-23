@@ -1,0 +1,24 @@
+# Rust
+/target
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Project-specific
+/reference/
+.claude/
+docs/dev/
+
+# Benchmark output
+benchmark_sweep_results.csv
+benchmark_sweep_plot.png
+
+# OS
+.DS_Store

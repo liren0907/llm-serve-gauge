@@ -1,0 +1,27 @@
+[project]
+name = "LLMServeGauge"
+version = "0.1.0"
+description = "LLM inference server benchmarking tool"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+local = ["ollama>=0.1.0"]
+plotting = ["matplotlib>=3.8.0"]
+all = ["ollama>=0.1.0", "matplotlib>=3.8.0"]
+test = ["pytest>=7.0"]
+dev = ["pytest>=7.0", "ollama>=0.1.0", "matplotlib>=3.8.0"]
+
+[project.scripts]
+llm-serve-gauge = "LLMServeGauge.main:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["LLMServeGauge*"]
